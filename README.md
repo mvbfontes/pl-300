@@ -44,7 +44,7 @@ Adicione esta playlist ao seu cronograma para revisar e reforçar os conceitos-c
 | Canal / Criador | Conteúdo / Playlist | Carga Horária |
 | :--- | :--- | :---: |
 | **Microsoft Reactor** | [Certificação PL-300: Torne-se um Analista de Dados em Power BI](https://youtube.com/playlist?list=PLmsFUfdnGr3xug02wrtI8Etavq0NrTefM&si=T2Mrre-Krh576DFW) | `5h` |
-
+| **Data with Baraa** | [Power BI Ultimate Course](https://www.youtube.com/playlist?list=PLNcg_FV9n7qZge4KDGqGtqgiuVuhVZWzu) |  `12h` |
 ---
 
 ## 🛠️ Como usar este repositório
